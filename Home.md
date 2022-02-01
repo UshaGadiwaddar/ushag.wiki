@@ -23,7 +23,11 @@
 |1|SENSING THE NUTS AND BOLTS|
 |2|INDICATE OF PROCESS COMPLICATION|
 
-##CONCEPT GENERATION 
+##CONCEPT GENERATION
+
+![WhatsApp Image 2022-02-02 at 4 21 57 AM (1)](https://user-images.githubusercontent.com/97152936/152065336-a9bb7226-0b48-45e5-9b2c-363f22a9ccb7.jpeg)
+
+ 
 
 
 
