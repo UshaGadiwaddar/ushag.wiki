@@ -1,9 +1,9 @@
-### carbon footprint : 
+## carbon footprint : 
 
              carbon footprint is the total carbon dioxide released due to your individual activities. 
 
 
-# example for carbon footprint: 
+## example for carbon footprint: 
 
              the carbon footprint of a bottle of water includes the carbon dioxide emitted during the manufacture of the bottle itself plus the amount emitted during the transportation of the bottle to the consumer.
 
@@ -43,7 +43,7 @@
      Building on from the previous point, start to plant more in your garden. Do some research on local plant species and hardy flora that do not require too much water. These are the best options when planting seeds. 
 
 
-##NAME : USHA GADIWADDAR
-##DIVISION : F
-##USN NO : 02FE21BCV049
-##GROUP NO : 6
+##NAME : USHA GADIWADDAR<>br
+##DIVISION : F<br>
+##USN NO : 02FE21BCV049<br>
+##GROUP NO : 6<br>
