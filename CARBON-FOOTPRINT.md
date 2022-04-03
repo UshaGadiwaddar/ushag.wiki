@@ -9,18 +9,18 @@
 
 
 
-# causes carbon footprint : 
+## causes carbon footprint : 
 
                      Human activities are responsible for almost all of the increase in greenhouse gases in the atmosphere over the last 150 years. The largest source of greenhouse gas emissions from human activities in the United States is from burning fossil fuels for electricity, heat, and transportation. 
   
 
-# How to limit carbon footprint : 
+## How to limit carbon footprint : 
 
- ## 1 Consume local and seasonal products (forget strawberries in winter) 
-##  2 Limit meat consumption, especially beef. 
-##  3 Select fish from sustainable fishing.
-##  4 Bring reusable shopping bags and avoid products with excessive plastic packaging.
-##  5 Make sure to buy only what you need, to avoid waste.
+  1 Consume local and seasonal products (forget strawberries in winter) 
+  2 Limit meat consumption, especially beef. 
+  3 Select fish from sustainable fishing.
+  4 Bring reusable shopping bags and avoid products with excessive plastic packaging.
+  5 Make sure to buy only what you need, to avoid waste.
 
 # how to reduce the carbon footprint : 
 
@@ -43,7 +43,7 @@
      Building on from the previous point, start to plant more in your garden. Do some research on local plant species and hardy flora that do not require too much water. These are the best options when planting seeds. 
 
 
-NAME : USHA GADIWADDAR
-DIVISION : F
-USN NO : 02FE21BCV049
-GROUP NO : 6
+##NAME : USHA GADIWADDAR
+##DIVISION : F
+##USN NO : 02FE21BCV049
+##GROUP NO : 6
